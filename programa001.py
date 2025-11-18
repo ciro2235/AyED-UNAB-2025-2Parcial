@@ -7,3 +7,5 @@ def busqueda(lista, x):
         i+=1
 
     return -1
+
+    #busqueda lineal devuelve posicion del elemento o caso contrario devuelve -1
