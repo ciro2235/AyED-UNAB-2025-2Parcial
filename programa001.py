@@ -6,4 +6,4 @@ def busqueda(lista, x):
             return i
         i+=1
 
-    return -1
+    return -1   

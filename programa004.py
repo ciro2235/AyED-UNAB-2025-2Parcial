@@ -1,3 +1,4 @@
+#problema de con la sintaxis en la linea 12 (if lista[medio] = x:)
 def busqueda(lista, x):
 
     izq = 0
@@ -8,7 +9,7 @@ def busqueda(lista, x):
         medio = (izq+der) // 2 
 
         print("DEBUG:", "izq:", izq, "der:", der, "medio:", medio)
-        if lista[medio] = x:
+        if lista[medio] == x:
              return medio
 
         elif lista[medio] > x:
